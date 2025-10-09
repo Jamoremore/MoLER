@@ -77,12 +77,20 @@ Evaluation conducted on BEIR benchmark datasets:
 ## Citation
 
 ```bibtex
-@article{lin2024moler,
-  title={Domain-Aware RAG: MoL-Enhanced RL for Efficient Training and Scalable Retrieval},
-  author={Lin, Hao},
-  journal={arXiv preprint},
-  year={2024},
-  institution={Southeast University}
+@article{Lin2026,
+  author       = {Hao Lin and
+                  Peitong Xie and
+                  Jingxue Chen and
+                  Jie Lin and
+                  Qingkun Tang and
+                  Qianchun Lu},
+  title        = {Domain-Aware RAG: MoL-Enhanced RL for Efficient Training and Scalable Retrieval},
+  journal      = {Proceedings of the EDBT'26},
+  year         = {2026},
+  note         = {To appear},
+  url          = {https://doi.org/10.XXXX/XXXXXX},
+  timestamp    = {2025-10-09},
+  bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 ```
 
